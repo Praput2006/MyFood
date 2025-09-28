@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<!--
+addNewFood.html
+เพื่อรับข้อมูลอาหารจากผู้ใช้งาน
+-->
+<html>
+    <head>
+        <meta charset="UTF-8">
+    </head>
+    <body>
+        <div>เพิ่มอาหาร</div>
+        <form action="${pageContext.request.contextPath}/AddNewFoodMySQL" method="post">
+            Name: <input type="text" name="foodName" required><br>
+
+        Category:
+        <select name="foodType">
+            <option value="boiled">Boiled</option>
+            <option value="stir-fried">Stir-fried</option>
+            <option value="curry">Curry</option>
+            <option value="fried">Fried</option>
+            <option value="salad">Salad</option>
+        </select><br><br>
+
+        Nutrients:<br>
+        <input type="checkbox" name="nutrient" value="Protein" required> Protein
+        <input type="checkbox" name="nutrient" value="Fat"> Fat<br>
+        <input type="checkbox" name="nutrient" value="Vitamin"> Vitamin    
+        <input type="checkbox" name="nutrient" value="Carbohydrate"> Carbohydrate<br><br>
+
+        Spiciness:<br>
+        <input type="radio" name="hotLevel" value="Not spicy" required> Not spicy
+        <input type="radio" name="hotLevel" value="Mild"> Mild
+        <input type="radio" name="hotLevel" value="Very spicy"> Very spicy<br><br>
+
+        Price: <input type="number" name="foodPrice" required><br><br>
+
+        <input type="submit" value="Add Food">
+    </form>
+</body>
+</html>
